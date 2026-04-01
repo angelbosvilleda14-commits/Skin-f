@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKIN F</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f8f8;
+}
+
+/* NAV */
+nav {
+    background: #393E46;
+    padding: 15px 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav h1 {
+    margin: 0;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-weight: 500;
+}
+
+/* PRODUCTOS */
+.container {
+    padding: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn {
+    background: #73946B;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #393E46;
+    color: white;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>SKIN F</h1>
+</nav>
+
+<section class="hero">
+    <h2>Cuida tu piel con lo mejor ✨</h2>
+    <p>Productos seleccionados para una piel sana y radiante</p>
+</section>
+
+<section class="container">
+    <h2>Catálogo</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc">
+            <h3>Serum Facial Vitamina C</h3>
+            <p class="price">$299 MXN</p>
+            <a href="https://wa.me/527731040343?text=Hola quiero el Serum Facial" target="_blank">
+                <button class="btn">Comprar</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c">
+            <h3>Protector Solar SPF 50</h3>
+            <p class="price">$250 MXN</p>
+            <a href="https://wa.me/527731040343?text=Hola quiero el Protector Solar" target="_blank">
+                <button class="btn">Comprar</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707">
+            <h3>Crema Hidratante</h3>
+            <p class="price">$320 MXN</p>
+            <a href="https://wa.me/527731040343?text=Hola quiero la Crema Hidratante" target="_blank">
+                <button class="btn">Comprar</button>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<a href="https://wa.me/527731040343" class="whatsapp" target="_blank">
+📲
+</a>
+
+<footer>
+    <p>© 2026 SKIN F</p>
+</footer>
+
+</body>
+</html>
